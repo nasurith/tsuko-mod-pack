@@ -1,0 +1,229 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/ATi Structures V1.4.7.jar"
+hash = "30aede1a34cb8f4b8416d97d58f72616175ad4a91eeb9171a39f90be1054249c"
+
+[[files]]
+file = "mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar"
+hash = "537f84f1153369d61878965846a8ead7c5eae3a6ad917b04c02521ad76182ad2"
+
+[[files]]
+file = "mods/AttributeFix-Forge-1.20.1-21.0.5.jar"
+hash = "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11"
+
+[[files]]
+file = "mods/Chunky-1.3.146 (1).jar"
+hash = "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141"
+
+[[files]]
+file = "mods/Clumps-forge-1.20.1-12.0.0.4.jar"
+hash = "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
+
+[[files]]
+file = "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+hash = "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676"
+
+[[files]]
+file = "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar"
+hash = "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
+
+[[files]]
+file = "mods/Echoes-of-Power-3_3_0-skills-fixed13-RAPIER-NOSHIFT-V4-DISARM-KNIFE2-COMBAT.jar"
+hash = "ae19a2b7e1c203dd131b71764d4c3d118c4ea9bb49cf8e87f4ff12af7a04760f"
+
+[[files]]
+file = "mods/FpsReducer2-forge-1.20.1-2.5.1.jar"
+hash = "997f034210e0fca20fa5a0e6ddd370c5444854fc97e69910161104160cea41ce"
+
+[[files]]
+file = "mods/Iceberg-1.20.1-forge-1.1.25.jar"
+hash = "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+
+[[files]]
+file = "mods/Incendium_1.20.x_v5.3.5.jar"
+hash = "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75"
+
+[[files]]
+file = "mods/MoogsStructureLib-forge-1.20-4.1.0.jar"
+hash = "94ca6e1a3bccb7d992b73d10d83bbf44543c8c5b4798c2ff0164854e401c1bc2"
+
+[[files]]
+file = "mods/Pehkui-3.8.2+1.20.1-forge.jar"
+hash = "54210f454c166f65a1bcbbfe4ea52e6f73e07844a793c7132f1af4076a0f42fc"
+
+[[files]]
+file = "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
+hash = "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1"
+
+[[files]]
+file = "mods/accessories-neoforge-1.0.0-beta.48+1.20.1.jar"
+hash = "1da10e840cbbf08338a1690c3045d21a6b7c46681fa69ef3054698c97cb98e0d"
+
+[[files]]
+file = "mods/alltheleaks-1.1.6-1.20.1-forge.jar"
+hash = "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0"
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+
+[[files]]
+file = "mods/artifacts-forge-9.5.20.jar"
+hash = "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4"
+
+[[files]]
+file = "mods/balm-forge-1.20.1-7.3.44.jar"
+hash = "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3"
+
+[[files]]
+file = "mods/betterchunkloading-1.20.1-5.4.jar"
+hash = "86ae160bdd974452e0198e27d473d43b25d6df8b0abebee95d6381ae90339caa"
+
+[[files]]
+file = "mods/betterfpsdist-1.20.1-6.0.jar"
+hash = "0fa8855bcdc67962f109a096381107f58917faa64c61dd99b32ae0e738aae4f7"
+
+[[files]]
+file = "mods/bettervillage-forge-1.20.1-3.3.1-all.jar"
+hash = "9e8b26db627f1eaa6f4daa3a771c5ac844ec29249bc251273df394736451d3f2"
+
+[[files]]
+file = "mods/black_flash-3.2-forge-1.20.1.jar"
+hash = "6185ea0ec60c8a45599a829430624651e3f415c81536564638318c2fe75b8548"
+
+[[files]]
+file = "mods/caelus-forge-3.2.0+1.20.1.jar"
+hash = "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+
+[[files]]
+file = "mods/clash-artifacts-1.5.2.jar"
+hash = "4814db760b2a9a3bc407515207496c0f04d60ed25ad1ffa9af4b45b312bf66b0"
+
+[[files]]
+file = "mods/cloth-config-11.1.136-forge.jar"
+hash = "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+
+[[files]]
+file = "mods/colorfulhearts-forge-1.20.1-4.3.16.jar"
+hash = "cff4fe41c167b6bdf15d41ab6778994434daddad833b938602b998890c86b696"
+
+[[files]]
+file = "mods/comboclash-forge-1.20.1-1.0.8-fluid-v45-stun-boxes.jar"
+hash = "49dc9c2cb768111516f632c258db7ab454bf9fdfcf221510ffe8e3cb0c4b4a3f"
+
+[[files]]
+file = "mods/configured-forge-1.20.1-2.2.3.jar"
+hash = "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f"
+
+[[files]]
+file = "mods/cristellib-1.1.6-forge.jar"
+hash = "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f"
+
+[[files]]
+file = "mods/cupboard-1.20.1-4.2.jar"
+hash = "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f"
+
+[[files]]
+file = "mods/curios-forge-5.14.1+1.20.1.jar"
+hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+
+[[files]]
+file = "mods/dcintegration-forge-3.0.7.1-1.20.1.jar"
+hash = "8da9fbc532229b4d55b4857c7fc28ded385ca6e621e95ba393a584aadef7868d"
+
+[[files]]
+file = "mods/entityculling-forge-1.12.2-mc1.20.1.jar"
+hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.6.jar"
+hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+
+[[files]]
+file = "mods/gpumemleakfix-1.20.1-1.8.jar"
+hash = "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46"
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.56.0.205.jar"
+hash = "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
+
+[[files]]
+file = "mods/knockedback-1.6.2-lockdown (2).jar"
+hash = "5bc73cde600c4e57d6481c9a5ea141c7a79125123d5925d297b37a1f093ba685"
+
+[[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.jar"
+hash = "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+
+[[files]]
+file = "mods/libraryferret-forge-1.20.1-4.0.0.jar"
+hash = "355f5000b56d6f355338bd494fcdb822f36e29cf9e3c27ebcc7720402a804510"
+
+[[files]]
+file = "mods/lootintegration_wda-1.8.jar"
+hash = "8645bc1926c231c715beb2393141c97079f9a84798039734479d69753ddd42bb"
+
+[[files]]
+file = "mods/lootintegrations-1.20.1-4.9.jar"
+hash = "01622870be232b4274311892c6d940d1b04fbe126408be8d19dedb4dc50bb108"
+
+[[files]]
+file = "mods/lootintegrations_ati-1.3.jar"
+hash = "66c089113b47cff86667f5be02ce67ec75c3119b8eeb03ca1d40826900f8be1e"
+
+[[files]]
+file = "mods/lootintegrations_dungeonsenhanced-1.8.jar"
+hash = "d064e608ca0bea501a5480d38a8eec9f9e01eda3a1cf5b96847b0749b8c8ea53"
+
+[[files]]
+file = "mods/lootjs-forge-1.20.1-2.13.1.jar"
+hash = "c1672330605a691b8a91b3a4d252f2d3a280f252874f1fc5fdd7cad07d13b719"
+
+[[files]]
+file = "mods/modernfix-forge-5.28.9-mc1.20.1.jar"
+hash = "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+
+[[files]]
+file = "mods/more_potion_effects-2.6.2-forge-1.20.1.jar"
+hash = "63ed7091b229a4f2bfba80473697d61c3cfe4fca0a8a6d1f84aab7842537c83d"
+
+[[files]]
+file = "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+hash = "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+
+[[files]]
+file = "mods/palladium-4.5.10-1.20.1-forge-numkeys.jar"
+hash = "2a09a9163b52d8ca9a0c32c4ef13470158c5ee14611fd79bd43efc2669508b6f"
+
+[[files]]
+file = "mods/projectile_damage-forge-3.2.2+1.20.1.jar"
+hash = "05d75229c1dfe096b74b1f756dbe92382979d409ad3a73b255f331ecae635978"
+
+[[files]]
+file = "mods/ranged_weapon_api-forge-2.3.4+1.20.1.jar"
+hash = "f39b67ba0294dd1fa52c3b62aedcc8e19b972dd76f6eeb234b9c9f001201743d"
+
+[[files]]
+file = "mods/respawningstructures-1.20.1-4.6.jar"
+hash = "581f9d5119cda272ad7f33f15bcf41b39cc96ad8eb43e62ca22c10687cd3ae5b"
+
+[[files]]
+file = "mods/rhino-forge-2001.2.3-build.10 (2).jar"
+hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+hash = "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c"
+
+[[files]]
+file = "mods/tru.e-ending-v1.1.0c.jar"
+hash = "3bf63a4ed7cb9a75727da2301fe0642ce74c9e0384cdb79e9b3570d3ab320aaa"
+
+[[files]]
+file = "mods/waystones-forge-1.20.1-14.1.21.jar"
+hash = "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80"

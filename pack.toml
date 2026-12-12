@@ -1,0 +1,13 @@
+name = "Tsuko nas pack"
+author = "nasurith"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2c986b29a1014f7871ced12b926ae30919e22faebcb2ce0014cd0a9c69eac526"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"
