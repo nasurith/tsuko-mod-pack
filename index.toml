@@ -109,8 +109,8 @@ file = "mods/colorfulhearts-forge-1.20.1-4.3.16.jar"
 hash = "cff4fe41c167b6bdf15d41ab6778994434daddad833b938602b998890c86b696"
 
 [[files]]
-file = "mods/comboclash-forge-1.20.1-1.0.8-fluid-v50-range-fix.jar"
-hash = "c14cf4776a587b5c878444c6234699ca840e55b69155be65c1f8d70fe97c8d81"
+file = "mods/comboclash-forge-1.20.1-1.0.8-fluid-v52-heavy-cancel.jar"
+hash = "6ddcb3ccc7e8a414adb9c80e55591b6a7cc35899aaabc91184e6a1eb7fecb8b1"
 
 [[files]]
 file = "mods/configured-forge-1.20.1-2.2.3.jar"
