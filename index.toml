@@ -29,8 +29,8 @@ file = "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar"
 hash = "b91ca5cd028b1c919e28851b984edd61874d44ad8038cdeee87315d2656cb292"
 
 [[files]]
-file = "mods/Echoes-of-Power-3_3_0-skills-fixed13-RAPIER-NOSHIFT-V4-DISARM-KNIFE2-COMBAT.jar"
-hash = "ae19a2b7e1c203dd131b71764d4c3d118c4ea9bb49cf8e87f4ff12af7a04760f"
+file = "mods/Echoes-of-Power-3_3_0-no-stat-upgrades.jar"
+hash = "1144e6c330bd493d563ffbabe8c05da283e09baf12ff6d7f5021f43227984123"
 
 [[files]]
 file = "mods/FpsReducer2-forge-1.20.1-2.5.1.jar"
@@ -97,8 +97,8 @@ file = "mods/caelus-forge-3.2.0+1.20.1.jar"
 hash = "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
 
 [[files]]
-file = "mods/clash-artifacts-1.5.2.jar"
-hash = "4814db760b2a9a3bc407515207496c0f04d60ed25ad1ffa9af4b45b312bf66b0"
+file = "mods/clash-artifacts-1.5.3 (1).jar"
+hash = "f66889934dd065bd3f6b58d2bd55155d355ea37ecbf309bd2a597f32aaab80bc"
 
 [[files]]
 file = "mods/cloth-config-11.1.136-forge.jar"
@@ -109,8 +109,8 @@ file = "mods/colorfulhearts-forge-1.20.1-4.3.16.jar"
 hash = "cff4fe41c167b6bdf15d41ab6778994434daddad833b938602b998890c86b696"
 
 [[files]]
-file = "mods/comboclash-forge-1.20.1-1.0.8-fluid-v45-stun-boxes.jar"
-hash = "49dc9c2cb768111516f632c258db7ab454bf9fdfcf221510ffe8e3cb0c4b4a3f"
+file = "mods/comboclash-forge-1.20.1-1.0.8-fluid-v47-movement-fixes.jar"
+hash = "48f5de2d4a991523299ca32e57b363dd442bb36e69ccc49777b9a164aa29f4ab"
 
 [[files]]
 file = "mods/configured-forge-1.20.1-2.2.3.jar"
@@ -153,8 +153,8 @@ file = "mods/jei-1.20.1-forge-15.56.0.205.jar"
 hash = "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c"
 
 [[files]]
-file = "mods/knockedback-1.6.2-lockdown (2).jar"
-hash = "5bc73cde600c4e57d6481c9a5ea141c7a79125123d5925d297b37a1f093ba685"
+file = "mods/knockedback-1.6.2-lockdown_3.jar"
+hash = "d700ac78bfce2ec060ef0d1b8cfa78743d04ddb7e7507e780b6a9bc23a61efae"
 
 [[files]]
 file = "mods/kubejs-forge-2001.6.5-build.26.jar"
